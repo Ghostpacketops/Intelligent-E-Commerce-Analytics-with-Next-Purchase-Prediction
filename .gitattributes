@@ -1,0 +1,6 @@
+# Treat Power BI files as binary so Git never attempts text diffs or merges.
+*.pbix binary
+
+# Keep documentation and Python source consistently text-based across Windows and GitHub.
+*.md text eol=lf
+*.py text eol=lf

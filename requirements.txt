@@ -1,0 +1,19 @@
+# Core data processing
+pyspark==3.5.5
+pandas==2.2.3
+numpy==2.2.5
+pyarrow==19.0.1
+
+# Machine learning and model persistence
+scikit-learn==1.6.1
+xgboost==2.1.4
+catboost==1.2.8
+joblib==1.4.2
+
+# Analysis and reporting
+matplotlib==3.10.1
+seaborn==0.13.2
+openpyxl==3.1.5
+
+# Generic upload portal
+streamlit==1.44.1

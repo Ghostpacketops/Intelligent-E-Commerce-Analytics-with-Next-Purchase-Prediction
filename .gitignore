@@ -1,0 +1,53 @@
+# Python environments and interpreter caches
+.venv/
+.venv311/
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Notebook, test, type-checking, and coverage caches
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local secrets and runtime logs
+.env
+.env.*
+!.env.example
+.envrc
+logs/
+*.log
+
+# Spark / Derby local runtime state
+spark-warehouse/
+metastore_db/
+derby.log
+*.lck
+
+# Reproducible local artifacts: retain locally or use Git LFS if submission rules require them.
+# Source code, documentation, and the Power BI report remain version-controlled.
+data/raw/
+data/processed/
+models/
+reports/
+powerbi/backups/
+powerbi/live_exports/
+powerbi/company_reports/
+data/platform/
+
+# Legacy clickstream material retained locally only
+extras/
+Notebook/
+RF_model/
+imgs/
+data_without_purchase_event.csv
+asdf.md
+
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
